@@ -1,0 +1,228 @@
+/* =========================
+   VARIABLES Y RESET
+   ========================= */
+:root{
+  --color-bg:#ffffff;
+  --color-text:#0f172a;
+  --color-muted:#64748b;
+  --color-primary:#744923;      /* café marca */
+  --color-border:#e2e8f0;
+  --shadow:0 4px 20px rgba(0,0,0,.08);
+  --radius:14px;
+  --container:1120px;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{
+  height:100%;
+  overflow-x:hidden;
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color:var(--color-text);
+  background:var(--color-bg);
+  line-height:1.6;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;padding-left:0}
+
+/* =========================
+   BOTONES
+   ========================= */
+.btn,button{
+  display:inline-block;
+  background:var(--color-primary);
+  color:#fff;border:0;border-radius:var(--radius);
+  padding:.8rem 1.2rem;font-weight:600;cursor:pointer;transition:.25s ease
+}
+.btn:hover,button:hover{background:#5c3718}
+
+.btn-outline,.btn-outline-black{
+  background:transparent;border:2px solid var(--color-primary);color:var(--color-primary)
+}
+.btn-outline:hover,.btn-outline-black:hover{background:var(--color-primary);color:#fff}
+
+/* =========================
+   HEADER + NAV
+   ========================= */
+.header{
+  position:sticky;top:0;z-index:100;background:#fff;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:14px 32px;border-bottom:1px solid var(--color-border);flex-wrap:wrap
+}
+.logo-group{display:flex;align-items:center;gap:10px}
+.logo-group .imagen{height:36px}
+.logo-text{font-family:"Playfair Display",serif;font-size:22px;font-weight:700;color:var(--color-primary)}
+
+.nav{gap:35px;align-items:center}
+.nav[hidden]{display:none !important}
+.nav a{
+  font-family:"Manrope",sans-serif;font-weight:600;font-size:18px;color:#000;
+  position:relative;padding-bottom:4px
+}
+.nav a:hover,.nav a[aria-current="page"]{color:var(--color-primary)}
+.nav a[aria-current="page"]::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--color-primary);border-radius:2px
+}
+
+/* Botón CTA */
+.inscribirme{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  border:1.5px solid #000;background:transparent;color:#000;
+  font-size:16px;border-radius:12px;padding:8px 14px
+}
+.inscribirme:hover{background:var(--color-primary);color:#fff}
+
+/* ===== Hamburguesa (3 líneas SVG) ===== */
+.nav-toggle{
+  display:none;background:transparent;border:none;width:44px;height:44px;
+  align-items:center;justify-content:center;cursor:pointer;z-index:101;padding:0
+}
+.nav-toggle svg{width:26px;height:26px}
+.nav-toggle .line{
+  fill:none;stroke:#000;stroke-width:2.5;stroke-linecap:round;
+  transition:transform .3s ease,opacity .2s ease;transform-origin:12px 12px
+}
+/* Animación a “X” */
+.nav-toggle[aria-expanded="true"] .line:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] .line:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] .line:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Nav responsive ===== */
+@media (min-width:901px){ .nav{display:flex} }
+@media (max-width:900px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    width:100%;display:flex;flex-direction:column;gap:12px;margin-top:10px;
+    background:#fff;padding:1rem 0;border-top:1px solid var(--color-border)
+  }
+  .nav a{font-size:16px;padding:8px 0}
+  .inscribirme{width:auto;margin-top:8px;align-self:center}
+}
+
+/* =========================
+   HERO
+   ========================= */
+#capitulo{padding:1rem;text-align:center}
+
+/* =========================
+   CURSOS RELACIONADOS
+   ========================= */
+.CC{padding:3rem 1rem;max-width:var(--container);margin:0 auto;text-align:center}
+.CC h2{font-family:"Playfair Display",serif;font-size:2rem;margin-bottom:1.5rem}
+
+/* Fila horizontal responsiva */
+.cc-static{
+  display:flex;justify-content:center;align-items:flex-start;flex-wrap:wrap;
+  gap:2rem;margin-top:1.5rem;text-align:center
+}
+.cc-card{width:160px;text-align:center}
+.cc-icon{
+  width:100px;height:100px;border-radius:999px;background:#efe9e5;
+  display:grid;place-items:center;box-shadow:var(--shadow);margin:0 auto .5rem
+}
+.cc-label{font-weight:600;color:#5a3a21}
+
+/* =========================
+   CONTENIDO
+   ========================= */
+.cont{background:rgba(116,73,35,.08);padding:3rem 1rem;text-align:center}
+.cont-inner{
+  display:flex;flex-direction:column;align-items:center;gap:1.5rem;max-width:900px;margin:auto
+}
+.cont .imagen{max-width:400px;border-radius:var(--radius);box-shadow:var(--shadow)}
+.cont .lista{
+  background:#fff;border:1px solid var(--color-border);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.5rem;text-align:left
+}
+@media (min-width:900px){
+  .cont-inner{flex-direction:row;justify-content:center;text-align:left}
+  .cont .imagen{width:45%}
+}
+
+/* =========================
+   INFORMACIÓN
+   ========================= */
+.info{background:#fbfaf8;padding:3rem 1rem}
+.info-grid{
+  display:grid;gap:1.5rem;max-width:var(--container);margin:auto;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr))
+}
+.card{background:#fff;border:1px solid var(--color-border);border-radius:10px;box-shadow:var(--shadow);padding:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
+.chip{background:#fff;border:1px solid #d9d9d9;border-radius:999px;padding:6px 12px;font-size:13px;color:#5a3a21;font-weight:600}
+
+/* =========================
+   TESTIMONIOS (centrado en móvil)
+   ========================= */
+.testimonios{background:#d9d9d9;padding:3rem 1rem;text-align:center}
+.T1{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;max-width:900px;
+  margin:0 auto 2rem;justify-items:center;align-items:center
+}
+.video-container{position:relative;padding-bottom:56.25%;height:0;width:100%}
+.video-container iframe{position:absolute;inset:0;width:100%;height:100%;border:none;border-radius:10px}
+@media (max-width:768px){
+  .T1{grid-template-columns:1fr;justify-items:center}
+  .video-container{width:100%;max-width:500px}
+}
+
+/* =========================
+   FORMULARIO (aislado solo para #form)
+   ========================= */
+.form{ padding:3rem 1rem; text-align:center; }
+.form h2{ font-family:"Playfair Display", serif; font-size:2rem; margin-bottom:1.5rem; color:var(--color-text); }
+
+.form form{
+  max-width:720px; margin:0 auto; background:#fff; border:1px solid var(--color-border);
+  border-radius:var(--radius); box-shadow:var(--shadow); padding:2rem; display:grid; gap:1rem;
+}
+
+/* Grid y campos */
+.form .form-grid{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.form .field{ display:flex; flex-direction:column; gap:.4rem; text-align:left; }
+.form .field-full{ grid-column:1 / -1; }
+
+/* Etiquetas y controles */
+.form label{ font-weight:600; color:var(--color-text); }
+.form input, .form select, .form textarea{
+  padding:.85rem 1rem; border:1px solid var(--color-border); border-radius:10px; font:inherit; background:#fff;
+}
+.form input:focus, .form select:focus, .form textarea:focus{
+  outline:none; border-color:var(--color-primary); box-shadow:0 0 0 3px rgba(116,73,35,.10);
+}
+
+/* Checkbox en línea con texto */
+.form .check{ display:flex; align-items:flex-start; gap:.5rem; font-size:.95rem; }
+
+/* Botón enviar */
+.form .submit-btn{
+  background:var(--color-primary); color:#fff; border:none; padding:1rem 1.5rem;
+  border-radius:10px; font-weight:600; cursor:pointer; transition:background .2s ease;
+}
+.form .submit-btn:hover{ background:#5c3718; }
+
+/* Mensajes de estado */
+.form .form-status{ margin-top:1rem; font-size:.95rem; color:#166534; }
+
+/* Responsive */
+@media (max-width:720px){ .form .form-grid{ grid-template-columns:1fr; } }
+
+
+/* =========================
+   FOOTER
+   ========================= */
+.footer{border-top:1px solid var(--color-border);background:#fff;text-align:center;padding:2rem 1rem}
+.footer .superior{display:grid;gap:1.5rem;max-width:var(--container);margin:0 auto 1rem}
+.footer .Icono_footer img{max-width:150px;margin:auto;border-radius:10px}
+.footer li{margin-bottom:.4rem;color:#333}
+.footer .inferior{border-top:1px solid var(--color-border);color:var(--color-muted);padding-top:1rem;font-size:.9rem}
+
+/* =========================
+   IPHONE SAFE AREA
+   ========================= */
+@supports (padding:max(0px)){
+  body{
+    padding-left:max(0px,env(safe-area-inset-left));
+    padding-right:max(0px,env(safe-area-inset-right));
+  }
+}
