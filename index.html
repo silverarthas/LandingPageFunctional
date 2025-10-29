@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dr Ruben Vargas - Urgencias en estética</title>
-  <meta name="description" content="Curso virtual en vivo sobre urgencias en estética con técnicas basadas en evidencia. Inscríbete y asegura tu cupo.">
+  <title>Dr Ruben Vargas - Anatomía facial</title>
+  <meta name="description" content="Curso virtual en vivo sobre anatomía facial con técnicas basadas en evidencia. Inscríbete y asegura tu cupo.">
 
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,220 +17,424 @@
 
 <body>
   <!-- ========================= HEADER ========================= -->
-  <header class="header">
-    <div class="logo-group">
-      <img class="imagen" src="assets/Loto.png" alt="Logo flor de loto">
-      <span class="logo-text">Dr. Rubén Vargas</span>
-    </div>
+<header class="header">
+  <!-- Marca -->
+  <div class="logo-group">
+    <img class="imagen" src="assets/loto.png" alt="Logo flor de loto">
+    <span class="logo-text">Dr. Rubén Vargas</span>
+  </div>
 
-    <button class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
-      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path class="line" d="M3 6h18" />
-        <path class="line" d="M3 12h18" />
-        <path class="line" d="M3 18h18" />
-      </svg>
-    </button>
+  <!-- Menú de escritorio -->
+  <nav class="nav-desktop">
+    <a href="#capitulo" aria-current="page">Anatomía facial</a>
+    <a href="#contenido">Contenido</a>
+    <a href="#testimonios">Testimonios</a>
+    <a href="#incluye">Información</a>
+  </nav>
 
-    <nav id="site-nav" class="nav" hidden>
-      <a href="#capitulo" aria-current="page">Urgencias en estética</a>
-      <a href="#contenido">Contenido</a>
-      <a href="#testimonios">Testimonios</a>
-      <a href="#info">Promociones</a>
-    </nav>
+  <!-- Botón CTA -->
+  <a class="btn inscribirme" href="#form">Inscribirme</a>
 
-    <a class="btn inscribirme" href="#form">Inscribirme</a>
-  </header>
+  <!-- Botón hamburguesa -->
+  <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+  </button>
 
+  <!-- Menú móvil (idéntico al de escritorio) -->
+  <nav id="mobile-menu" class="mobile-menu" hidden>
+    <ul role="menu">
+      <li><a href="#capitulo" role="menuitem" aria-current="page" class="is-active">Anatomía facial</a></li>
+      <li><a href="#contenido" role="menuitem">Contenido</a></li>
+      <li><a href="#testimonios" role="menuitem">Testimonios</a></li>
+      <li><a href="#incluye" role="menuitem">Información</a></li>
+      <li><a href="#form" role="menuitem" class="cta-mobile">Inscribirme</a></li>
+    </ul>
+  </nav>
+</header>
   <!-- ========================= HERO ========================= -->
   <section id="capitulo">
-    <img class="imagen" src="assets/flyer.jpeg" alt="Flyer" style="width: 50%; height: auto; display:block; margin:auto;">
+    <img class="imagen" src="assets/anatomia.jpeg" alt="Flyer" style="height:auto; display:block; margin:auto;">
   </section>
 
   <!-- ========================= CURSOS ========================= -->
   <section class="CC" id="cursos">
     <h2>Cursos relacionados</h2>
-    <div class="cc-static">
-      <div class="cc-card">
-        <a href="laser.html" class="cc-link">
-          <div class="cc-icon">
-            <img class="imagen" src="assets/icon1.png" alt="Melasma">
-          </div>
-          <span class="cc-label">Melasma</span>
-        </a>
-      </div>
-      <div class="cc-card">
-        <a href="peels.html" class="cc-link">
-          <div class="cc-icon">
-            <img class="imagen" src="assets/icon1.png" alt="Acné">
-          </div>
-          <span class="cc-label">Acné</span>
-        </a>
-      </div>
-      <div class="cc-card">
-        <a href="topicals.html" class="cc-link">
-          <div class="cc-icon">
-            <img class="imagen" src="assets/icon1.png" alt="Botox">
-          </div>
-          <span class="cc-label">Toxina Botulínica</span>
-        </a>
-      </div>
+
+    <div class="cc-grid">
+      <a href="assets/Melasma.jpg" class="cc-card">
+        <img class="imagen" src="assets/Melasma.jpg" alt="Melasma">
+        <span class="cc-label">Melasma</span>
+      </a>
+
+      <a href="assets/acne.jpeg"class="cc-card">
+        <img class="imagen" src="assets/acne.jpeg" alt="Acné">
+        <span class="cc-label">Acné</span>
+      </a>
+
+      <a href="assets/botox.jpeg" class="cc-card">
+        <img class="imagen" src="assets/botox.jpeg" alt="Toxina Botulínica">
+        <span class="cc-label">Toxina Botulínica</span>
+      </a>
+
+      <a href="assets/urgencias.png" class="cc-card">
+        <img class="imagen" src="assets/urgencias.png" alt="Urgencias en estética">
+        <span class="cc-label">Urgencias en estética</span>
+      </a>
     </div>
   </section>
 
   <!-- ========================= CONTENIDO ========================= -->
   <section class="cont" id="contenido">
     <h2>Contenido</h2>
+
     <div class="cont-inner">
-      <img class="imagen" src="assets/contenido.jpeg" alt="Contenido del curso">
-      <div class="lista">
-        <h3>Anatomía facial</h3>
-        <h4>Lo que aprenderás</h4>
-        <ul class="checklist_items">
-          <li>Evaluación y manejo de urgencias más comunes</li>
-          <li>Prevención de complicaciones</li>
-          <li>Protocolos basados en evidencia</li>
-          <li>Casos clínicos reales</li>
-        </ul>
-        <button>Inscríbete</button>
+      <!-- Imagen de la sección -->
+      <img class="imagen" src="assets/anatomia.jpeg" alt="Contenido del curso">
+
+      <!-- Grid de sesiones con acordeón -->
+      <div class="grid-sesiones" data-accordion="single"><!-- usa "single" si quieres sólo una abierta -->
+        <!-- Sesión 1 -->
+        <div class="sesion-box">
+          <details>
+            <summary>
+              <span>Sesión 1: Planos de la cara</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="sesion-content">
+              <ul>
+                <li>✨ Aplicaciones precisas y resultados naturales se logran al conocer los planos.</li>
+                <li>🛡️ Minimizar migración y nodulaciones con la profundidad adecuada.</li>
+                <li>📍 Cada plano guía la técnica y producto en áreas específicas.</li>
+                <li>🧴 Plano superficial: piel y tejido subcutáneo.</li>
+                <li>💪 Plano intermedio: SMAS.</li>
+                <li>🦴 Planos profundos: músculos y periostio.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <!-- Sesión 2 -->
+        <div class="sesion-box">
+          <details>
+            <summary>
+              <span>Sesión 2: Sistema Venoso y Arterial</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="sesion-content">
+              <ul>
+                <li>🩸 Conocimiento de arterias para procedimientos seguros y mejor recuperación.</li>
+                <li>⚠️ Complicaciones reducidas al identificar puntos de riesgo.</li>
+                <li>💧 Venas y drenaje venoso: estrategias para minimizar hematomas.</li>
+                <li>🩸 Arteria facial, temporal, oftálmica.</li>
+                <li>🌊 Vena facial, angular.</li>
+                <li>⚡ Zonas de riesgo: región glabelar, surco nasoyugal.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <!-- Sesión 3 -->
+        <div class="sesion-box">
+          <details>
+            <summary>
+              <span>Sesión 3: Inervación</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="sesion-content">
+              <ul>
+                <li>😌 Procedimientos cómodos y control de expresiones al conocer el nervio facial.</li>
+                <li>🚫 Parálisis y dolor prolongado se evitan al mapear el trigémino.</li>
+                <li>🔍 Zonas sensibles y técnicas para minimizar molestias.</li>
+                <li>🧠 Nervio facial: temporal, cigomática, bucal, mandibular, cervical.</li>
+                <li>🧠 Nervio trigémino: oftálmica, maxilar, mandibular.</li>
+                <li>💋 Áreas sensibles: labios, región nasal.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <!-- Sesión 4 -->
+        <div class="sesion-box">
+          <details>
+            <summary>
+              <span>Sesión 4: Músculos</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </summary>
+            <div class="sesion-content">
+              <ul>
+                <li>🎭 Estética y expresiones naturales al conocer músculos profundos y superficiales.</li>
+                <li>⚖️ Corrección de asimetrías, cuidado en zonas como párpados y sonrisa.</li>
+                <li>⏳ Papel en envejecimiento y uso de microdosis para balance.</li>
+                <li>🦷 Músculos profundos: masetero, temporal, pterigoideos.</li>
+                <li>😊 Músculos superficiales: frontal, orbicular del ojo, cigomáticos, orbicular de los labios, depresor del ángulo de la boca.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ========================= INFORMACIÓN ========================= -->
-  <section class="info" id="info">
-    <div class="info-grid">
-      <div class="Incluye">
-        <h3>Incluye</h3>
-        <ul class="chips">
-          <li><span class="chip">Certificado digital</span></li>
-          <li><span class="chip">Grabación incluida</span></li>
-          <li><span class="chip">Material PDF</span></li>
-          <li><span class="chip">Grupo de WhatsApp</span></li>
-        </ul>
-        <button class="btn-outline-black">Reservar mi cupo · cupos limitados</button>
-      </div>
+  <!-- ========================= SECCIÓN INCLUYE ========================= -->
+<section class="incluye-section" id="incluye">
+  <div class="incluye-container">
+    <h3 class="incluye-title">Incluye</h3>
 
+    <!-- Botones redondeados en horizontal -->
+    <div class="incluye-buttons">
+      <a href="#form" class="pill-btn">Certificado de asistencia</a>
+      <a href="#form" class="pill-btn">Memorias del evento</a>
+      <a href="#form" class="pill-btn">Acceso a la grabación</a>
+      <a href="#form" class="pill-btn">Grupo de apoyo en WhatsApp</a>
+    </div>
+
+    <!-- CTA principal -->
+    <a href="#form" class="btn cta-main">Reservar mi cupo<br><small>Cupos limitados</small></a>
+  </div>
+</section>
+
+  <!-- ========================= SECCIÓN INFORMACIÓN ========================= -->
+<section class="informacion-section" id="informacion">
+  <div class="informacion-container">
+
+    <!-- Tarjetas -->
+    <div class="info-grid">
+      <!-- Tarjeta 1: Información del evento -->
       <article class="card info-card">
-        <h4>Información del evento</h4>
+        <h4>Información del evento</h4><br>
         <ul class="info-list">
-          <li>📅 Sábado 20 de septiembre</li>
-          <li>🕗 8:00 a.m. – 1:00 p.m.</li>
+          <li>📅 3, 5, 10 y 12 de noviembre</li>
+          <li>🕗 7:00 p.m. – 8:30 p.m.</li>
           <li>📍 Virtual en vivo por Zoom</li>
         </ul>
-        <button class="btn btn-outline">Detalles del evento</button>
+        <br>
       </article>
 
+      <!-- Tarjeta 2: Promoción vigente -->
       <article class="card promo-card">
         <h4>Promoción vigente</h4>
-        <div class="promo-rows">
-          <p><strong>Valor regular:</strong> $200.000 COP</p>
-          <p><strong>Pronto pago:</strong> $150.000 COP<br><small>(hasta el 1 de septiembre)</small></p>
-          <p><strong>Reserva:</strong> $50.000 COP para asegurar el cupo</p>
-        </div>
-        <button class="btn btn-outline">Ver condiciones</button>
+        <p><strong>Totalmente gratuito</strong></p><br>
+        <p><strong>Grupo VIP:</strong> Si han participado en otros eventos <small>(total interacción con la clase y material incluido)</small></p>
+        <br>
+        <p><strong>General:</strong> Solo pueden observar <small>(sin participación ni material incluido)</small></p><br>
+        <!--<a href="#condiciones" class="btn">Ver condiciones</a>-->
       </article>
     </div>
-  </section>
-
-  <!-- ========================= TESTIMONIOS ========================= -->
-  <section class="testimonios" id="testimonios">
-    <h2>Testimonios</h2>
-    <div class="T1">
-      <div class="video-container">
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Testimonio 1" allowfullscreen></iframe>
-      </div>
-      <div class="video-container">
-        <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Testimonio 2" allowfullscreen></iframe>
-      </div>
+  </div>
+</section>
+<!-- ========================= SECCIÓN TESTIMONIOS ========================= -->
+<section class="testimonios" id="testimonios">
+  <h2>Testimonios</h2>
+  
+  <div class="T1">
+    <!-- Video 1 -->
+    <div class="video-container">
+      <iframe 
+        src="https://www.youtube.com/embed/Wt7Na0P0OrQ?rel=0&controls=0&modestbranding=1"
+        title="Testimonio 1 - Marinela Hincapié"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+      <p class="testimonio-nombre">Marinela Hincapié</p>
+      <p class="testimonio-profesion">Cosmetóloga y Cosmiatra</p>
     </div>
-    <a class="btn" href="testimonios.html">Ver más testimonios</a>
-  </section>
+
+    <!-- Video 2 -->
+    <div class="video-container">
+      <iframe 
+        src="https://www.youtube.com/embed/bp2_ofSneu8?rel=0&controls=0&modestbranding=1"
+        title="Testimonio 2 - Yuliana Castro"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+      <p class="testimonio-nombre">Yuliana Castro</p>
+      <p class="testimonio-profesion">Cosmetóloga</p>
+    </div>
+
+    <!-- Video 3 -->
+    <div class="video-container">
+      <iframe 
+        src="https://www.youtube.com/embed/rQckZhNcbS8?rel=0&controls=0&modestbranding=1"
+        title="Redes Sociales - Dr. Rubén Vargas"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+      <p class="testimonio-nombre">Redes Sociales</p>
+      <p class="testimonio-profesion">Dr. Rubén Vargas</p>
+    </div>
+  </div>
+
+  <!-- <a class="btn" href="testimonios.html">Ver más testimonios</a> -->
+</section>
 
   <!-- ========================= FORMULARIO ========================= -->
-  <section class="form" id="form">
-    <h2>Inscripción</h2>
+<section class="form" id="form">
+  <h2>Inscripción</h2>
 
-    <form id="inscripcionForm" novalidate>
-      <input type="hidden" name="curso" value="Urgencias en estética">
-      <input type="hidden" name="origen_url" value="">
+  <form id="inscripcionForm" novalidate>
+    <input type="hidden" name="curso" value="Urgencias en estética">
+    <input type="hidden" name="origen_url" value="">
 
-      <div class="form-grid">
-        <div class="field field-full">
-          <label for="nombre">Nombre completo *</label>
-          <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre y apellido">
-        </div>
-
-        <div class="field">
-          <label for="documento">Documento de identidad *</label>
-          <input type="text" id="documento" name="documento" required placeholder="C.C. / DNI / Pasaporte">
-        </div>
-
-        <div class="field">
-          <label for="profesion">Profesión / Especialidad *</label>
-          <input type="text" id="profesion" name="profesion" required placeholder="Ej. Médico(a), Esteticista">
-        </div>
-
-       <div class="field">
-  <label for="participo">¿Has participado en algún evento de nosotros este año? *</label>
-  <select id="participo" name="participo" required>
-    <option value="">Selecciona</option>
-    <option value="Melasma">Melasma</option>
-    <option value="Acné">Acné</option>
-    <option value="Urgencias en estética">Urgencias en estética</option>
-    <option value="No">No, es mi primera vez</option>
-  </select>
-</div>
-
-        <div class="field field-full">
-          <label for="email">Correo electrónico *</label>
-          <input type="email" id="email" name="email" required placeholder="tunombre@correo.com">
-        </div>
-
-        <div class="field field-full">
-          <label class="check">
-            <input type="checkbox" id="acepta" name="acepta" required>
-            <span>Acepto ser contactad@ y el tratamiento de mis datos para fines del curso *</span>
-          </label>
-        </div>
+    <div class="form-grid">
+      <div class="field field-full">
+        <label for="nombre">Nombre completo *</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre y apellido">
       </div>
 
-      <button type="submit" class="btn submit-btn">Enviar inscripción</button>
-      <div class="form-status" role="status"></div>
-    </form>
+      <div class="field">
+        <label for="documento">Documento de identidad *</label>
+        <input type="text" id="documento" name="documento" required placeholder="C.C. / DNI / Pasaporte">
+      </div>
+
+      <div class="field">
+        <label for="profesion">Profesión / Especialidad *</label>
+        <input type="text" id="profesion" name="profesion" required placeholder="Ej. Médico(a), Esteticista">
+      </div>
+
+      <!-- NUEVO CAMPO: TELÉFONO (se guarda como 'telefono') -->
+      <div class="field">
+        <label for="telefono">Número telefónico *</label>
+        <input
+          type="tel"
+          id="telefono"
+          name="telefono"
+          required
+          inputmode="tel"
+          pattern="[\d\s()+-]{7,}"
+          placeholder="+indicativo y número"
+          title="Ingresa un teléfono válido (puede incluir +, -, paréntesis y espacios)"
+        >
+      </div>
+
+      <div class="field">
+        <label for="participo">¿Has participado en algún evento de nosotros este año? *</label>
+        <select id="participo" name="participo" required>
+          <option value="">Selecciona</option>
+          <option value="Melasma">Melasma</option>
+          <option value="Acné">Acné</option>
+          <option value="Urgencias en estética">Urgencias en estética</option>
+          <option value="No">No, es mi primera vez</option>
+        </select>
+      </div>
+
+      <div class="field field-full">
+        <label for="email">Correo electrónico *</label>
+        <input type="email" id="email" name="email" required placeholder="tunombre@correo.com">
+      </div>
+
+      <div class="field field-full">
+        <label class="check">
+          <input type="checkbox" id="acepta" name="acepta" required>
+          <span>Acepto ser contactad@ y el tratamiento de mis datos para fines del curso *</span>
+        </label>
+      </div>
+    </div>
+
+    <button type="submit" class="btn submit-btn">Enviar inscripción</button>
+    <div class="form-status" role="status"></div>
+  </form>
+</section>
+<!-- ========================= FOOTER ========================= -->
+ <footer class="footer">
+  <!-- Superior -->
+  <section class="footer-top">
+    <div class="footer-inner">
+      <!-- Columna 1: Marca -->
+      <div class="footer-brand">
+        <img class="footer-avatar" src="assets/drruben.jpeg" alt="Dr. Rubén Vargas">
+
+        <div class="brand-heading">
+          <img class="brand-lotus" src="assets/lotow.png" alt="Logo flor de loto">
+          <h2 class="brand-title">ANATOMÍA FACIAL</h2>
+        </div>
+
+        <p class="brand-tagline">
+          Formación clara, precisa y basada en evidencia.
+        </p>
+      </div>
+
+      <!-- Columna 2: Cursos -->
+      <nav class="footer-col">
+        <h3 class="footer-col-title">Cursos</h3>
+        <ul class="footer-links">
+          <li><a href="melasma.html">Melasma</a></li>
+          <li><a href="acne.html">Acné</a></li>
+          <li><a href="topicals.html">Toxina botulínica</a></li>
+          <li><a href="urgencias.html">Urgencias en estética</a></li>
+        </ul>
+      </nav>
+
+      <!-- Columna 3: Contáctanos -->
+<nav class="footer-col">
+  <h3 class="footer-col-title">Contáctanos</h3>
+  <ul class="footer-links contact-list">
+    <li>
+      <a href="mailto:ruben.vargas.md@gmail.com" target="_blank" rel="noopener">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2" ry="2"/>
+          <polyline points="3,7 12,13 21,7"/>
+        </svg>
+        Email
+      </a>
+    </li>
+
+    <li>
+      <a href="tel:+573147679159">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1A19.5 19.5 0 0 1 3.2 8.8 19.8 19.8 0 0 1 .1 0.3 2 2 0 0 1 2 0h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .5 3a2 2 0 0 1-.4 1.7l-1.2 1.2a16 16 0 0 0 6.3 6.3l1.2-1.2a2 2 0 0 1 1.7-.4c1 .2 2 .4 3 .5a2 2 0 0 1 1.7 2z"/>
+        </svg>
+        Teléfono
+      </a>
+    </li>
+
+    <li>
+      <a href="https://wa.me/573147679159" target="_blank" rel="noopener">
+        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20 3.9A9.9 9.9 0 0 0 3.9 20L2 22l2.5-.7A10 10 0 1 0 20 3.9z"/>
+          <path d="M16.5 14.5c-.3-.1-1.8-.8-2.1-.9-.3-.1-.5 0-.7.2l-.9.9a8 8 0 0 1-3.5-3.5l.9-.9c.2-.2.2-.4.2-.7-.1-.3-.8-1.8-.9-2.1s-.3-.4-.6-.4h-1a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.3s.9 2.9 2.1 4.3c1.2 1.3 3.3 2.6 4.7 2.9 1.4.3 2 0 2.3-.3.3-.3.4-.6.3-1v-1c0-.3-.2-.5-.4-.6z"/>
+        </svg>
+        WhatsApp
+      </a>
+    </li>
+  </ul>
+</nav>
+
+      <!-- Columna 4: Síguenos -->
+      <div class="footer-col">
+        <h3 class="footer-col-title">Síguenos</h3>
+        <div class="socials">
+          <a class="social-btn" aria-label="Instagram" href="https://instagram.com/drrubenvargas" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11zm0 2a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.75-.75a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/>
+            </svg>
+          </a>
+
+          <a class="social-btn" aria-label="Facebook" href="https://facebook.com" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.5V5.1c-.3 0-1.3-.1-2.5-.1-2.4 0-4 1.4-4 4v2h-2.7v3h2.7v8h3.4z"/>
+            </svg>
+          </a>
+
+          <a class="social-btn" aria-label="TikTok" href="https://tiktok.com" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M21 8.5c-2 0-3.8-.8-5.1-2.2V17a7 7 0 1 1-7.7-6.9v3.7a3.3 3.3 0 1 0 2.4 3.2V2h3.3a5.8 5.8 0 0 0 5.1 5.8z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <!-- ========================= FOOTER ========================= -->
-  <footer class="footer">
-    <section class="superior">
-      <div class="Icono_footer">
-        <img class="imagen" src="assets/icono.jpg" alt="Icono footer">
-      </div>
-
-      <div>
-        <h3>Secciones</h3>
-        <ul>
-          <li>Memorias</li>
-          <li>Certificado de asistencia</li>
-          <li>Grabación del evento por 1 mes</li>
-          <li>Soporte por WhatsApp</li>
-        </ul>
-      </div>
-
-      <div class="contacto">
-        <p>Tel: 3147679159</p>
-      </div>
-
-      <div class="redes">
-        <p>Redes sociales</p>
-      </div>
-    </section>
-
-    <section class="inferior">
-      <p>©2025 De lo básico a lo último: Urgencias en estética. Todos los derechos reservados.</p>
-    </section>
-  </footer>
-
-    <!-- ========================= SCRIPT NAV ========================= -->
+  <!-- Inferior -->
+  <section class="footer-bottom">
+    <div class="footer-bottom-inner">
+      ©2025 Dr. Rubén Vargas - Anatomía Facial. Todos los derechos reservados.
+    </div>
+  </section>
+</footer>
+  <!-- ========================= SCRIPT NAV ========================= -->
   <script>
     document.addEventListener('DOMContentLoaded', function(){
       const btn = document.querySelector('.nav-toggle');
@@ -265,7 +469,7 @@
 
   <!-- === Envío del formulario a Google Apps Script (no-cors simple) === -->
   <script>
-    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzIrJXcERxmILelWVdlKsaT7ziyaG14tGJddOGZ_tsiGzLZ6zCrD3Mes2194DO-fQn7KA/exec';
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby8gOBGC818gh4khOxpw0Q1n4z7RYCuqa2SYdmz1CgBs-Z-_BW6VzVp4dCpMAhnqTjs2Q/exec';
 
     (function(){
       const form = document.getElementById('inscripcionForm');
@@ -305,13 +509,11 @@
 
           await fetch(SCRIPT_URL, {
             method: 'POST',
-            // Petición "simple" para evitar CORS
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(data),
             mode: 'no-cors'
           });
 
-          // En no-cors no se puede leer la respuesta: asumimos éxito si no hubo excepción
           showStatus('¡Inscripción enviada! Te contactaremos pronto.');
           form.reset();
         } catch (err){
@@ -323,5 +525,73 @@
       });
     })();
   </script>
+
+  <!-- ========================= ACORDEÓN SOLO-UNO-ABIERTO ========================= -->
+  <script>
+    // Mantiene solo una sesión abierta si data-accordion="single"
+    (function(){
+      const grid = document.querySelector('.grid-sesiones');
+      if(!grid || grid.dataset.accordion !== 'single') return;
+
+      grid.addEventListener('toggle', (e) => {
+        const toggled = e.target;
+        if(toggled.tagName !== 'DETAILS' || !toggled.open) return;
+        grid.querySelectorAll('details[open]').forEach(d => {
+          if(d !== toggled) d.open = false;
+        });
+      }, true);
+    })();
+  </script>
+<script>
+(() => {
+  const btn = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+
+  if (!btn || !menu) return;
+
+  // === Abrir menú ===
+  function openMenu() {
+    btn.setAttribute('aria-expanded', 'true');
+    menu.hidden = false;
+    document.addEventListener('click', onDocClick);
+    document.addEventListener('keydown', onKey);
+  }
+
+  // === Cerrar menú ===
+  function closeMenu() {
+    btn.setAttribute('aria-expanded', 'false');
+    menu.hidden = true;
+    document.removeEventListener('click', onDocClick);
+    document.removeEventListener('keydown', onKey);
+  }
+
+  // === Alternar apertura/cierre ===
+  function toggleMenu() {
+    (btn.getAttribute('aria-expanded') === 'true') ? closeMenu() : openMenu();
+  }
+
+  // === Cierre al hacer clic fuera del menú ===
+  function onDocClick(e) {
+    if (!menu.contains(e.target) && !btn.contains(e.target)) {
+      closeMenu();
+    }
+  }
+
+  // === Cierre con tecla ESC ===
+  function onKey(e) {
+    if (e.key === 'Escape') closeMenu();
+  }
+
+  // === Cierre al hacer clic en cualquier enlace del menú ===
+  menu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      closeMenu();
+    });
+  });
+
+  // === Evento principal del botón ===
+  btn.addEventListener('click', toggleMenu);
+})();
+</script>
 </body>
 </html>
